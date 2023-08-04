@@ -4,7 +4,18 @@ Thank you for your interest in the **Grape** 🍇 project. To reproduce the resu
 
 Please note that since part of **Grape** 🍇 involves communicating with the NVIDIA GPU kernel module via the `/proc` filesystem, which, to my best knowledge, cannot be handled easily with Docker. Therefore, all of the following steps are done natively (i.e., outside the Docker environment). We also assume that the OS is either Ubuntu 20.04 or 22.04.
 
-1. Install the build essentials:
+1. Install the build essential:
+
+   ```Bash
+   sudo apt-get update
+   sudo apt-get install -y --no-install-recommends git \
+        wget \
+        curl \
+        vim \
+        build-essential \
+        python3-dev \
+        python-is-python3
+   ```
    
 1. Checkout **Grape**'s 🍇 source code:
 
