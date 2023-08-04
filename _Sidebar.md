@@ -1,3 +1,2 @@
 - Prerequisites
-  1. `open-gpu-kernel-modules`
-  1. `CUDA`
+  1. [NVIDIA GPU Driver](./NVIDIA-GPU-Driver)
