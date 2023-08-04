@@ -22,6 +22,8 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    python get-pip.py && rm -f get-pip.py
 
    pip install cmake matplotlib pytest
+
+   sudo ./install_build_essentials.sh
    ```
    
 1. Checkout **Grape**'s 🍇 source code:
