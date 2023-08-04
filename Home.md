@@ -6,8 +6,8 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
 
 1. Checkout **Grape**'s 🍇 source code:
    ```Bash
-   /workspace$ git clone https://github.com/UofT-EcoSystem/Grape-MICRO56-Artifact
+   git clone https://github.com/UofT-EcoSystem/Grape-MICRO56-Artifact
    ```
-1. Install a customized version of the NVIDIA GPU driver (please refer to [**this page**](./NVIDIA-GPU-Driver).
+1. Install a customized version of the NVIDIA GPU driver (please refer to [**this page**](./NVIDIA-GPU-Driver)).
 
 # Evaluation
