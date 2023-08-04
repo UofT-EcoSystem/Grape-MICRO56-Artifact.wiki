@@ -4,6 +4,12 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
 
 # Setup Instructions
 
+1. Uninstall all existing NVIDIA GPU driver components:
+
+   ```Bash
+   sudo apt-get purge -y "^nvidia*" && sudo apt-get autoremove -y
+   sudo nvidia-uninstall
+   ```
 1. Checkout the `open-gpu-kernel-modules` submodule:
 
    ```Bash
@@ -15,12 +21,6 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    ```Bash
    export NVIDIA_DRIVER_VERSION=525.89.02
    wget https://us.download.nvidia.com/XFree86/Linux-x86_64/${NVIDIA_DRIVER_VERSION}/NVIDIA-Linux-x86_64-${NVIDIA_DRIVER_VERSION}.run
-   ```
-1. Uninstall all existing NVIDIA GPU driver components:
-
-   ```Bash
-   sudo apt-get purge -y "^nvidia*" && sudo apt-get autoremove -y
-   sudo nvidia-uninstall
    ```
 1. Configure the Linux kernel modules to avoid potential installation and runtime errors:
 
