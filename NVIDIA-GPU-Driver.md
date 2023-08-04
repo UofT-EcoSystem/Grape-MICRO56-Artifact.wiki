@@ -45,12 +45,11 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    basicConstraints=critical,CA:FALSE \n\
    keyUsage=digitalSignature \n\
    subjectKeyIdentifier=hash \n\
-   authorityKeyIdentifier=keyid" > x509.genkey
+   authorityKeyIdentifier=keyid" >x509.genkey
 
    sudo apt-get install openssl
-   openssl req -new -nodes -utf8 -sha512 -days 36500 -batch -x509 -config x509.genkey \
-     -outform DER -out signing_key.x509 -keyout signing_key.pem
-   sudo mv signing_key.pem signing_key.x509 `find /usr/src/linux-*/certs`
+   openssl req -new -nodes -utf8 -sha512 -days 36500 -batch -x509 -config x509.genkey -outform DER -out signing_key.x509 -keyout signing_key.pem
+   sudo mv signing_key.pem signing_key.x509 $(find /usr/src/linux-*/certs)
    ```
 
    </td>
@@ -87,8 +86,7 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    <td>
 
    ```Bash
-   sudo echo "options nvidia NVreg_OpenRmEnableUnsupportedGpus=1" \
-     > /etc/modprobe.d/whitelist-unsupported-gpus.conf
+   sudo echo "options nvidia NVreg_OpenRmEnableUnsupportedGpus=1" > /etc/modprobe.d/whitelist-unsupported-gpus.conf
    ```
 
    </td>
