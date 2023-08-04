@@ -8,6 +8,6 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ```Bash
    /workspace$ git clone https://github.com/UofT-EcoSystem/Grape-MICRO56-Artifact
    ```
-1. `open-gpu-kernel-modules`: Please refer to page [**open-gpu-kernel-modules**](./open-gpu-kernel-modules).
+1. Install a customized version of the NVIDIA GPU driver (please refer to [**this page**](./NVIDIA-GPU-Driver).
 
 # Evaluation
