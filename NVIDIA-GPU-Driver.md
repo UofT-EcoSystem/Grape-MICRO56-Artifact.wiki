@@ -115,7 +115,7 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    
    ```Bash
    make modules -j
-   make modules_install -j
+   sudo make modules_install -j
    ```
 1. Install the user space component and follow the prompts on the terminal:
 
