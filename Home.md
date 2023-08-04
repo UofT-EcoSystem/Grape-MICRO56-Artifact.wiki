@@ -2,6 +2,8 @@ Thank you for your interest in the Grape project. To reproduce the results in th
 
 # Prerequisites
 
-Please note that since part of the Grape's project involves a 
+Please note that since part of Grape involves communicating with the NVIDIA GPU kernel module via the `/proc` filesystem. 
+
+- [open-gpu-kernel-modules]: 
 
 # Evaluation
