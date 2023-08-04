@@ -44,7 +44,7 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    ```
    The Nouveau kernel driver is currently in use
    ```
-   [1]
+   when the user space driver component is being installed.
 
    </td>
    </tr>
@@ -97,7 +97,10 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
 
    [1] https://askubuntu.com/questions/841876/how-to-disable-nouveau-kernel-driver
 
-   [2] https://github.com/NVIDIA/open-gpu-kernel-modules#compatible-gpus
+   [2] 
+
+   [3]
+
 1. Build and install  the customized GPU kernel from source:
    
    ```Bash
