@@ -107,9 +107,14 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
 
    [2] https://github.com/NVIDIA/open-gpu-kernel-modules#compatible-gpus
 
-1. Build and install  the customized GPU kernel from source:
+1. Build and install the kernel space component of the driver:
    
    ```Bash
    make modules -j
    make modules_install -j
+   ```
+1. Install the user space component and follow the prompts on the terminal:
+
+   ```Bash
+   sudo sh NVIDIA-Linux-x86_64-${NVIDIA_DRIVER_VERSION}.run --no-kernel-modules
    ```
