@@ -40,7 +40,9 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    </td>
    <td>
 
-   `The Nouveau kernel driver is currently in use` [1]
+   ```
+   The Nouveau kernel driver is currently in use
+   ``` [1]
 
    </td>
    </tr>
