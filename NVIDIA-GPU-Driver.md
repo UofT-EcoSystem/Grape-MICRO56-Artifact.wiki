@@ -1,6 +1,6 @@
-- [Overview](#Overview)
-- [Setup Instructions](#Setup-Instructions)
-- [Verification](#Verification)
+- [Overview](#overview)
+- [Setup Instructions](#setup-instructions)
+- [Verification](#verification)
 
 # Overview
 
