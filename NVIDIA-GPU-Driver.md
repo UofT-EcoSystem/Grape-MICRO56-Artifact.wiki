@@ -55,7 +55,10 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    </td>
    <td>
 
-   `NVRM: GPU 0000:01:00.0: RmInitAdapter failed!` (for desktop or workstation GPUs such as NVIDIA RTX 3090) [2]
+   ```
+   NVRM: GPU 0000:01:00.0: RmInitAdapter failed!
+   ``` 
+   (for desktop or workstation GPUs such as NVIDIA RTX 3090) [2]
 
    </td>
    </tr>
