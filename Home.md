@@ -10,20 +10,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
 1. Make sure that common software dependencies are installed properly:
 
    ```Bash
-   sudo apt-get update
-   sudo apt-get install -y --no-install-recommends git \
-        wget \
-        curl \
-        vim \
-        build-essential \
-        python3-dev \
-        python-is-python3
-   wget https://bootstrap.pypa.io/get-pip.py
-   python get-pip.py && rm -f get-pip.py
-
-   pip install cmake matplotlib pytest
-
-   sudo ./install_build_essentials.sh
+   ./install_build_essentials.sh
    ```
    
 1. Checkout **Grape**'s 🍇 source code:
