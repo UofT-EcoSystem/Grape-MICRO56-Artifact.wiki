@@ -35,6 +35,7 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    sudo echo "\
    blacklist nouveau
    options nouveau modeset=0" > /etc/modprobe.d/blacklist-nouveau.conf
+   sudo update-initramfs -u
    ```
 
    </td>
@@ -74,4 +75,21 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    
    ```Bash
    make modules -j
+   ```
+
+   ```
+   echo -e "[ req ] \n\
+   default_bits = 4096 \n\
+   distinguished_name = req_distinguished_name \n\
+   prompt = no \n\
+   x509_extensions = myexts \n\
+
+   [ req_distinguished_name ] \n\
+   CN = Modules \n\
+   \n\
+   [ myexts ] \n\
+   basicConstraints=critical,CA:FALSE \n\
+   keyUsage=digitalSignature \n\
+   subjectKeyIdentifier=hash \n\
+   authorityKeyIdentifier=keyid" > x509.genkey
    ```
