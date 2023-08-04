@@ -1,5 +1,8 @@
 Thank you for your interest in **Grape** 🍇.
 
+- [Prerequisites](#prerequisites)
+- [Evaluation](#evaluation)
+
 # Prerequisites
 
 Please note that since part of **Grape** 🍇 involves communicating with the NVIDIA GPU kernel module via the `/proc` filesystem, which, to my best knowledge, cannot be handled easily with Docke, all of the following steps are done natively (i.e., outside the Docker environment). We also assume that the OS is either Ubuntu 20.04 or 22.04.
