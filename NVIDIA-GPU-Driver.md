@@ -16,10 +16,51 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    export NVIDIA_DRIVER_VERSION=525.89.02
    wget https://us.download.nvidia.com/XFree86/Linux-x86_64/${NVIDIA_DRIVER_VERSION}/NVIDIA-Linux-x86_64-${NVIDIA_DRIVER_VERSION}.run
    ```
-1. Uninstall all existing GPU driver components:
+1. Uninstall all existing NVIDIA GPU driver components:
 
    ```Bash
    sudo apt-get purge -y "^nvidia*" && sudo apt-get autoremove -y
    sudo nvidia-uninstall
    ```
-1. 
+1. Modify the Linux kernel module configurations to avoid installation/runtime errors:
+
+   <table>
+   <tr>
+   <th>Command</th><th>Issue Resovled</th>
+   </tr>
+   <tr>
+   <td>
+
+   ```Bash
+   sudo echo "\
+   blacklist nouveau
+   options nouveau modeset=0" > /etc/modprobe.d/blacklist-nouveau.conf
+   ```
+
+   </td>
+   <td>
+
+   `The Nouveau kernel driver is currently in use` [1]
+
+   </td>
+   </tr>
+   <tr>
+   <td>
+
+   ```Bash
+   sudo echo "options nvidia NVreg_OpenRmEnableUnsupportedGpus=1" \
+     > /etc/modprobe.d/whitelist-unsupported-gpus.conf
+   ```
+
+   </td>
+   <td>
+
+   `NVRM: GPU 0000:01:00.0: RmInitAdapter failed!` (for desktop or workstation GPUs such as NVIDIA RTX 3090) [2]
+
+   </td>
+   </tr>
+   </table>
+
+   [1] https://askubuntu.com/questions/841876/how-to-disable-nouveau-kernel-driver
+
+   [2] https://github.com/NVIDIA/open-gpu-kernel-modules#compatible-gpus
