@@ -10,7 +10,7 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    git submodule update --init submodules/open-gpu-kernel-modules
    cd submodules/open-gpu-kernel-modules
    ```
-1. Download the official NVIDIA GPU driver installer:
+1. Download the official driver installer:
 
    ```Bash
    export NVIDIA_DRIVER_VERSION=525.89.02
@@ -27,44 +27,6 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    <table>
    <tr>
    <th>Command</th><th>Issue Resovled</th>
-   </tr>
-   <tr>
-   <td>
-
-   ```Bash
-   sudo echo "\
-   blacklist nouveau
-   options nouveau modeset=0" > /etc/modprobe.d/blacklist-nouveau.conf
-   sudo update-initramfs -u
-   ```
-
-   </td>
-   <td>
-
-   ```
-   The Nouveau kernel driver is currently in use
-   ```
-   when the user space driver component is being installed.
-
-   </td>
-   </tr>
-   <tr>
-   <td>
-
-   ```Bash
-   sudo echo "options nvidia NVreg_OpenRmEnableUnsupportedGpus=1" \
-     > /etc/modprobe.d/whitelist-unsupported-gpus.conf
-   ```
-
-   </td>
-   <td>
-
-   ```
-   NVRM: GPU 0000:01:00.0: RmInitAdapter failed!
-   ``` 
-   (for desktop or workstation GPUs such as NVIDIA RTX 3090) [2]
-
-   </td>
    </tr>
    <tr>
    <td>
@@ -92,14 +54,60 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    ```
 
    </td>
+   <td>
+
+   ```
+   No such file or directory: bss_file.c
+   ```
+   when the kernel space component is being installed [1].
+
+   </td>
+   </tr>
+   <tr>
+   <td>
+
+   ```Bash
+   sudo echo "\
+   blacklist nouveau
+   options nouveau modeset=0" > /etc/modprobe.d/blacklist-nouveau.conf
+   sudo update-initramfs -u
+   ```
+
+   </td>
+   <td>
+
+   ```
+   The Nouveau kernel driver is currently in use
+   ```
+   when the user space component is being installed [2].
+
+   </td>
+   </tr>
+   <tr>
+   <td>
+
+   ```Bash
+   sudo echo "options nvidia NVreg_OpenRmEnableUnsupportedGpus=1" \
+     > /etc/modprobe.d/whitelist-unsupported-gpus.conf
+   ```
+
+   </td>
+   <td>
+
+   ```
+   NVRM: GPU 0000:01:00.0: RmInitAdapter failed!
+   ``` 
+   when the driver is initialized at runtime (for desktop or workstation GPUs such as NVIDIA RTX 3090) [3].
+
+   </td>
    </tr>
    </table>
 
-   [1] https://askubuntu.com/questions/841876/how-to-disable-nouveau-kernel-driver
+   [1] https://superuser.com/q/1214116
 
-   [2] 
+   [1] https://askubuntu.com/q/841876
 
-   [3]
+   [2] https://github.com/NVIDIA/open-gpu-kernel-modules#compatible-gpus
 
 1. Build and install  the customized GPU kernel from source:
    
