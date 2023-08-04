@@ -22,7 +22,7 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    sudo apt-get purge -y "^nvidia*" && sudo apt-get autoremove -y
    sudo nvidia-uninstall
    ```
-1. Modify the Linux kernel module configurations to avoid installation/runtime errors:
+1. Modify the Linux kernel module configurations to avoid installation and runtime errors:
 
    <table>
    <tr>
@@ -70,3 +70,8 @@ The NVIDIA GPU driver has a kernel space and a user space component. We will be 
    [1] https://askubuntu.com/questions/841876/how-to-disable-nouveau-kernel-driver
 
    [2] https://github.com/NVIDIA/open-gpu-kernel-modules#compatible-gpus
+1. Build and install  the customized GPU kernel from source:
+   
+   ```Bash
+   make modules -j
+   ```
