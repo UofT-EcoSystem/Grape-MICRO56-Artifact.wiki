@@ -28,7 +28,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    When the machine is rebooted, make sure that the message `NVRM: loading customized kernel module from Grape` appears when running the command `sudo dmesg`. If it does not, reinstall the GPU driver and then reboot again:
 
    ```Bash
-   ./scripts/1-Optional-reinstall_NVIDIA_GPU_driver.sh
+   ./scripts/1-install_NVIDIA_GPU_driver.sh --reinstall
    sudo reboot
    ```
 1. Install CUDA:
