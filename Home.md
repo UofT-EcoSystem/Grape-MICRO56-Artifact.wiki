@@ -18,10 +18,28 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ```Bash
    git clone https://github.com/UofT-EcoSystem/Grape-MICRO56-Artifact
    ```
-1. Install a customized version of the NVIDIA GPU driver.
+1. Install our customized NVIDIA GPU driver and then reboot the machine:
 
    ```Bash
    ./scripts/1-install_NVIDIA_GPU_driver.sh
+   sudo reboot
+   ```
+
+   When the machine is rebooted, make sure that the message `NVRM: loading customized kernel module from Grape` appears when running the command `sudo dmesg`. If it does not, reinstall the GPU driver and then reboot again:
+
+   ```Bash
+   ./scripts/1-Optional-reinstall_NVIDIA_GPU_driver.sh
+   sudo reboot
+   ```
+1. Install CUDA:
+
+   ```Bash
+   ./scripts/2-install_CUDA.sh
+   ```
+1. Build PyTorch from source:
+
+   ```Bash
+   ./scripts/3-build_PyTorch.sh
    ```
 
 # Evaluation
