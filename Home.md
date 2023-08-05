@@ -28,6 +28,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    When the machine is rebooted, make sure that the message `NVRM: loading customized kernel module from Grape` appears when running the command `sudo dmesg`. If it does not, reinstall the GPU driver and then reboot again:
 
    ```Bash
+   # Note the `--reinstall` option.
    ./scripts/1-install_NVIDIA_GPU_driver.sh --reinstall
    sudo reboot
    ```
@@ -36,7 +37,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ```Bash
    ./scripts/2-install_CUDA.sh
    ```
-1. Build PyTorch from source:
+1. Build PyTorch:
 
    ```Bash
    ./scripts/3-build_PyTorch.sh
