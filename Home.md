@@ -18,10 +18,10 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ```Bash
    git clone https://github.com/UofT-EcoSystem/Grape-MICRO56-Artifact
    ```
-1. Install a customized version of the NVIDIA GPU driver (please refer to [**this page**](./NVIDIA-GPU-Driver)).
+1. Install a customized version of the NVIDIA GPU driver.
 
    ```Bash
-   ./scripts/1-install_NVIDIA_GPU_driver.sh 
+   ./scripts/1-install_NVIDIA_GPU_driver.sh
    ```
 
 # Evaluation
