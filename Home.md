@@ -1,9 +1,9 @@
 Thank you for your interest in **Grape** 🍇.
 
-- [Prerequisites](#prerequisites)
-- [Evaluation](#evaluation)
+- [Installation](#installation)
+- [Experiment Workflow](#experiment-workflow)
 
-# Prerequisites
+# Installation
 
 Please note that since part of **Grape** 🍇 involves communicating with the NVIDIA GPU kernel module via the `/proc` filesystem (which, to my best knowledge, cannot be handled easily with Docker), all of the following steps are done natively (i.e., outside the Docker environment). We also assume that the OS is either Ubuntu 20.04 or 22.04.
 
@@ -43,4 +43,4 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ./scripts/3-build_PyTorch.sh
    ```
 
-# Evaluation
+# Experiment Workflow
