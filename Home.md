@@ -10,7 +10,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
 1. Make sure that common software dependencies are installed properly:
 
    ```Bash
-   ./install_build_essentials.sh
+   ./scripts/0-install_build_essentials.sh
    ```
    
 1. Checkout **Grape**'s 🍇 source code:
@@ -19,5 +19,9 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    git clone https://github.com/UofT-EcoSystem/Grape-MICRO56-Artifact
    ```
 1. Install a customized version of the NVIDIA GPU driver (please refer to [**this page**](./NVIDIA-GPU-Driver)).
+
+   ```Bash
+   ./scripts/1-install_NVIDIA_GPU_driver.sh 
+   ```
 
 # Evaluation
