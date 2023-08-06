@@ -42,7 +42,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ```Bash
    ./scripts/3-build_PyTorch.sh
    ```
-1. Checkout the HuggingFace Transformers submodule:
+1. Checkout the HuggingFace Transformers submodule (no building or installation is required):
 
    ```Bash
    git submodule update --init submodules/transformers
