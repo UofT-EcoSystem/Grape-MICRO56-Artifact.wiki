@@ -47,6 +47,10 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ```Bash
    git submodule update --init submodules/transformers
    ```
+1. Finally, use the `activate` script to modify the environment variables accordingly:
 
+   ```Bash
+   source activate
+   ```
 
 # Experiment Workflow
