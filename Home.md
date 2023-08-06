@@ -50,7 +50,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
 1. Finally, use the `activate` script to modify the environment variables accordingly:
 
    ```Bash
-   source activate
+   source scripts/activate
    ```
 
 # Experiment Workflow
