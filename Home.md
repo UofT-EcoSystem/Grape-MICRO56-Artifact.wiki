@@ -32,7 +32,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ./scripts/1-install_NVIDIA_GPU_driver.sh --reinstall
    sudo reboot
    ```
-1. Install CUDA:
+1. Install CUDA (with cuDNN):
 
    ```Bash
    ./scripts/2-install_CUDA.sh
@@ -42,7 +42,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ```Bash
    ./scripts/3-build_PyTorch.sh
    ```
-1. Checkout the HuggingFace Transformers repository:
+1. Checkout the HuggingFace Transformers submodule:
 
    ```Bash
    git submodule update --init submodules/transformers
