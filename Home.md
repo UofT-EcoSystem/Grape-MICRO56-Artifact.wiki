@@ -7,17 +7,17 @@ Thank you for your interest in **Grape** 🍇.
 
 Please note that since part of **Grape** 🍇 involves communicating with the NVIDIA GPU kernel module via the `/proc` filesystem (which, to my best knowledge, cannot be handled easily with Docker), all of the following steps are done natively (i.e., outside the Docker environment). We also assume that the OS is either Ubuntu 20.04 or 22.04.
 
+1. Checkout **Grape**'s 🍇 source code:
+
+   ```Bash
+   git clone https://github.com/UofT-EcoSystem/Grape-MICRO56-Artifact
+   ```
 1. Make sure that common software dependencies are installed properly:
 
    ```Bash
    ./scripts/0-install_build_essentials.sh
    ```
    
-1. Checkout **Grape**'s 🍇 source code:
-
-   ```Bash
-   git clone https://github.com/UofT-EcoSystem/Grape-MICRO56-Artifact
-   ```
 1. Install our customized NVIDIA GPU driver and then reboot the machine:
 
    ```Bash
