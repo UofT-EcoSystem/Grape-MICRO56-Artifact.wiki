@@ -74,6 +74,8 @@ Wav2Vec2 ___           ___
 
 ## Runtime Performance (Figure 11)
 
+The script
+
 ```Bash
 ./scripts/Experiment_Workflow/2-test_runtime_performance.sh --model=gpt2
 ./scripts/Experiment_Workflow/2-test_runtime_performance.sh --model=gptj
@@ -83,11 +85,34 @@ Wav2Vec2 ___           ___
 runs the experiments that measure the runtime performance of different models (under 3 different settings, namely Baseline, PtGraph, and Grape as described in the paper). At the end of the experiments, the results are dumped into a CSV file named "speedometer.csv" and visualized as follows:
 
 ```
-Name     Attrs              Avg Std min Median MAX
-Baseline {"Model": "GPT-2"} ___ ___ ___ ___    ___
-PtGraph  {"Model": "GPT-2"} ___ ___ ___ ___    ___
-Grape    {"Model": "GPT-2"} ___ ___ ___ ___    ___
-...
+Name     Attrs                 Avg Std min Median MAX
+Baseline {"Model": "GPT-2"}    ___ ___ ___ ___    ___
+PtGraph  {"Model": "GPT-2"}    ___ ___ ___ ___    ___
+Grape    {"Model": "GPT-2"}    ___ ___ ___ ___    ___
+Baseline {"Model": "GPT-J"}    ___ ___ ___ ___    ___
+PtGraph  {"Model": "GPT-J"}    ___ ___ ___ ___    ___
+Grape    {"Model": "GPT-J"}    ___ ___ ___ ___    ___
+Baseline {"Model": "Wav2Vec2"} ___ ___ ___ ___    ___
+PtGraph  {"Model": "Wav2Vec2"} ___ ___ ___ ___    ___
+Grape    {"Model": "Wav2Vec2"} ___ ___ ___ ___    ___
 ```
 
 ## Runtime Breakdown (Figure 12)
+
+The script
+
+```Bash
+./scripts/Experiment_Workflow/3-test_runtime_breakdown.sh
+```
+
+runs the experiments that compare the runtime breakdown of the GPT-2 model at 3 different stages (input preparation, model, and beam search) between PtGraph and Grape. At the end of the experiments, the results are dumped into a CSV file named "gpt2_generate_profile.csv" and visualized as follows:
+
+```
+Name       Attrs                   Avg Std min Median MAX
+InputPrep  {"Executor": "PtGraph"} ___ ___ ___ ___    ___
+Model      {"Executor": "PtGraph"} ___ ___ ___ ___    ___
+BeamSearch {"Executor": "PtGraph"} ___ ___ ___ ___    ___
+InputPrep  {"Executor": "Grape"}   ___ ___ ___ ___    ___
+Model      {"Executor": "Grape"}   ___ ___ ___ ___    ___
+BeamSearch {"Executor": "Grape"}   ___ ___ ___ ___    ___
+```
