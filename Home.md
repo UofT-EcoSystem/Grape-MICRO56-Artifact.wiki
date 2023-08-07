@@ -15,13 +15,13 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
 1. Make sure that common software dependencies are installed properly:
 
    ```Bash
-   ./scripts/0-install_build_essentials.sh
+   ./scripts/Installation/0-install_build_essentials.sh
    ```
    
 1. Install our customized NVIDIA GPU driver and then reboot the machine:
 
    ```Bash
-   ./scripts/1-install_NVIDIA_GPU_driver.sh
+   ./scripts/Installation/1-install_NVIDIA_GPU_driver.sh
    sudo reboot
    ```
 
@@ -29,18 +29,18 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
 
    ```Bash
    # Note the `--reinstall` option.
-   ./scripts/1-install_NVIDIA_GPU_driver.sh --reinstall
+   ./scripts/Installation/1-install_NVIDIA_GPU_driver.sh --reinstall
    sudo reboot
    ```
 1. Install CUDA:
 
    ```Bash
-   ./scripts/2-install_CUDA.sh
+   ./scripts/Installation/2-install_CUDA.sh
    ```
 1. Build PyTorch:
 
    ```Bash
-   ./scripts/3-build_PyTorch.sh
+   ./scripts/Installation/3-build_PyTorch.sh
    ```
 1. Checkout the HuggingFace Transformers submodule (no building or installation is required):
 
@@ -50,7 +50,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
 1. Finally, use the `activate` script to modify the environment variables accordingly:
 
    ```Bash
-   source scripts/activate
+   source scripts/Installation/activate
    ```
 
 # Experiment Workflow
