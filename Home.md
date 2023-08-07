@@ -32,7 +32,7 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ./scripts/1-install_NVIDIA_GPU_driver.sh --reinstall
    sudo reboot
    ```
-1. Install CUDA (with cuDNN):
+1. Install CUDA:
 
    ```Bash
    ./scripts/2-install_CUDA.sh
