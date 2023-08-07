@@ -54,3 +54,25 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ```
 
 # Experiment Workflow
+
+## Metadata Compression (Figure 13)
+
+The script
+
+```Bash
+./scripts/Experiment_Workflow/1-test_metadata_compression.sh
+```
+
+runs the experiments that compress CUDA graphs' memory regions and calculate the compression ratios for different models. At the end of the experiments, the results are dumped into a CSV file named "metadata_compression.csv" and visualized as follows:
+
+```
+Model    Original Size Compressed Size
+GPT-2    ___           ___
+GPT-J    ___           ___
+Wav2Vec2 ___           ___
+```
+
+## Runtime Performance (Figure 11)
+
+
+## Runtime Breakdown (Figure 12)
