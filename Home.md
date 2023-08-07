@@ -74,5 +74,20 @@ Wav2Vec2 ___           ___
 
 ## Runtime Performance (Figure 11)
 
+```Bash
+./scripts/Experiment_Workflow/2-test_runtime_performance.sh --model=gpt2
+./scripts/Experiment_Workflow/2-test_runtime_performance.sh --model=gptj
+./scripts/Experiment_Workflow/2-test_runtime_performance.sh --model=wav2vec2
+```
+
+runs the experiments that measure the runtime performance of different models (under 3 different settings, namely Baseline, PtGraph, and Grape as described in the paper). At the end of the experiments, the results are dumped into a CSV file named "speedometer.csv" and visualized as follows:
+
+```
+Name     Attrs              Avg Std min Median MAX
+Baseline {"Model": "GPT-2"} ___ ___ ___ ___    ___
+PtGraph  {"Model": "GPT-2"} ___ ___ ___ ___    ___
+Grape    {"Model": "GPT-2"} ___ ___ ___ ___    ___
+...
+```
 
 ## Runtime Breakdown (Figure 12)
