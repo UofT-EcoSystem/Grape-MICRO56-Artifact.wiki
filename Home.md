@@ -32,6 +32,26 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
    ./scripts/Installation/1-install_NVIDIA_GPU_driver.sh --reinstall
    sudo reboot
    ```
+   - You will be asked some questions upon installing/uninstalling the GPU driver. Most of the questions are regarding the X server, which, to our best knowledge, does not affect the experiment results:
+     - Questions when installing:
+       > An alternate method of installing the NVIDIA driver was detected ...
+       > 
+       > Please review the message provided by the maintainer of this alternate installation method and decide how to proceed:
+
+       Continue installation
+       > You specified the '--no-kernel-modules' command line option ... Please ensure that NVIDIA kernel modules matching this driver version are installed separately.
+
+       Ok
+       > Install NVIDIA's 32-bit compatibility libraries?
+       
+       No
+       > Unable to determine the path to install the libglvnd EGL vendor library config files.
+
+       Ok
+     - One question when uninstalling:
+       > Would you like to run `nvidia-xconfig --restore-original-backup` to attempt restoration of the original X configuration file?
+
+       No
 1. Install CUDA:
 
    ```Bash
@@ -69,6 +89,7 @@ runs the experiments that compress CUDA graphs' memory regions and calculate the
 Model    Original Size Compressed Size
 GPT-2    ___           ___
 GPT-J    ___           ___
+Wav2Vec2 ___           ___
 Wav2Vec2 ___           ___
 ```
 
