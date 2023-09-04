@@ -93,6 +93,8 @@ Wav2Vec2 ___           ___
 Wav2Vec2 ___           ___
 ```
 
+The last two rows both correspond to the Wav2Vec2 model, with the former being the forward pass and the latter being the backward pass. Hence, they should be **summed** together for the total GPU memory consumption for Wav2Vec2.
+
 ## Runtime Performance (Figure 11)
 
 The script
