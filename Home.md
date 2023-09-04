@@ -38,20 +38,23 @@ Please note that since part of **Grape** 🍇 involves communicating with the NV
        > 
        > Please review the message provided by the maintainer of this alternate installation method and decide how to proceed:
 
-       Continue installation
+       "Continue installation"
        > You specified the '--no-kernel-modules' command line option ... Please ensure that NVIDIA kernel modules matching this driver version are installed separately.
 
-       Ok
+       "Ok"
        > Install NVIDIA's 32-bit compatibility libraries?
        
-       No
+       "No"
        > Unable to determine the path to install the libglvnd EGL vendor library config files.
 
-       Ok
+       "Ok"
+       > Would you like to run the nvidia-xconfig utility to automatically update your X configuration file so that the NVIDIA X driver will be used when you restart X?  Any pre-existing X configuration file will be backed up.
+
+       "No"
      - One question when uninstalling:
        > Would you like to run `nvidia-xconfig --restore-original-backup` to attempt restoration of the original X configuration file?
 
-       No
+       "No"
 1. Install CUDA:
 
    ```Bash
